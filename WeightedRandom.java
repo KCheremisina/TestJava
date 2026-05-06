@@ -32,4 +32,5 @@ public class WeightedRandom {
         System.out.println("Случайный лут: ");
         System.out.print(randomItems.getRandom());
     }
+    
 }
